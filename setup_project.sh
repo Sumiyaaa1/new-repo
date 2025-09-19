@@ -17,7 +17,7 @@ mkdir -p $PROJECT_NAME/docs
 touch  $PROJECT_NAME/src/app.y
 touch  $PROJECT_NAME/docs/README.md
 echo -e  ".pyc \n pycache" > $PROJECT_NAME/.gitignore 
- 
+read -p "githubiin repo https url oruulna uu" GIT_URL  
 git remote add origin $GIT_URL
 git branch -M main 
 git push -u origin main 
